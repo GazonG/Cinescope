@@ -1,5 +1,5 @@
 import { Locator, expect, test } from '@playwright/test';
-import { BasePage } from './base-page';
+import { BasePage } from './base.page';
 
 export class MainPage extends BasePage {
   PAGE_URL = 'https://dev-cinescope.t-qa.ru';

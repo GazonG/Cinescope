@@ -1,6 +1,6 @@
 import { test } from '@playwright/test';
-import { LoginPage } from '../pages/login-page';
-import { MainPage } from '../pages/main-page';
+import { LoginPage } from '../pages/login.page';
+import { MainPage } from '../pages/main.page';
 
 test('Проверка авторизации', async ({ page }) => {
   const loginPage = new LoginPage(page);
